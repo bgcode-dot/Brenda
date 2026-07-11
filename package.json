@@ -27,6 +27,6 @@
   "homepage": "https://github.com/bgcode-dot/Brenda#readme",
   "devDependencies": {
     "serve": "^14.2.6",
-    "wrangler": "^3.0.0"
+    "wrangler": "^4.110.0"
   }
 }
