@@ -1,0 +1,32 @@
+{
+  "name": "brenda",
+  "version": "1.0.0",
+  "description": "Brenda static website deployed on Cloudflare Pages",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build needed for static site'",
+    "deploy": "wrangler pages deploy . --project-name=brenda",
+    "start": "serve .",
+    "dev": "serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bgcode-dot/Brenda.git"
+  },
+  "keywords": [
+    "static-site",
+    "cloudflare-pages",
+    "brenda"
+  ],
+  "author": "bgcode-dot",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bgcode-dot/Brenda/issues"
+  },
+  "homepage": "https://github.com/bgcode-dot/Brenda#readme",
+  "devDependencies": {
+    "serve": "^14.2.6",
+    "wrangler": "^3.0.0"
+  }
+}
